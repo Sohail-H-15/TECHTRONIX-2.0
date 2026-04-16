@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TECHTRONIX 2.0 Rule Book</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;600;700&family=JetBrains+Mono:wght@400;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="glow-blob top-left"></div>
+    <div class="glow-blob bottom-right"></div>
+
+    <header>
+        <div class="logo">
+            <span class="glitch" data-text="</>"> &lt;/&gt; </span>
+        </div>
+        <h1 class="main-title glitch" data-text="TECHTRONIX 2.0">TECHTRONIX 2.0</h1>
+        <p class="subtitle">OFFICIAL RULE BOOK & EVENT SCHEDULE</p>
+    </header>
+
+    <main class="container">
+        <div id="activities-grid" class="grid">
+            <!-- Cards will be injected by JavaScript -->
+        </div>
+    </main>
+
+    <!-- Modal for details -->
+    <div id="details-modal" class="modal">
+        <div class="modal-content glass-panel">
+            <span class="close-btn">&times;</span>
+            <div class="modal-header">
+                <h2 id="modal-title">Activity Title</h2>
+                <div class="modal-meta" id="modal-meta">Day x, Time</div>
+            </div>
+            <div class="modal-body">
+                <div class="section">
+                    <h3>> Overview</h3>
+                    <p id="modal-desc"></p>
+                </div>
+                <div class="section">
+                    <h3>> Instructions</h3>
+                    <ul id="modal-instructions" class="terminal-list"></ul>
+                </div>
+                <div class="section">
+                    <h3>> Rules</h3>
+                    <ul id="modal-rules" class="terminal-list"></ul>
+                </div>
+                <div class="section highlight-section">
+                    <h3>> Judging Criteria</h3>
+                    <ul id="modal-judging" class="terminal-list"></ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>Prepare for the challenge. Hack the future.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
