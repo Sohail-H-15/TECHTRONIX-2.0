@@ -2,7 +2,7 @@ const activities = [
     {
         id: 1,
         title: "DataRush",
-        time: "Day 1, 21/4/26 | 11:00 AM - 12:00 PM",
+        time: "Day 1, 21/4/26 at 02:00 PM - 03:00 PM",
         description: "A high-intensity data analysis challenge where participants will be provided with structured datasets (MongoDB JSON format).",
         instructions: [
             "Total no. of datasets: 1",
@@ -34,7 +34,7 @@ const activities = [
     {
         id: 2,
         title: "Breach Hunt",
-        time: "Day 1, 21/4/26 | 2:00 PM - 3:30 PM",
+        time: "Day 1, 21/4/26 at 03:30 PM - 05:00 PM",
         description: "An interactive cyber challenge where participants must navigate through a simulated attack scenario using clues.",
         instructions: [
             "Total no. of levels: 10",
@@ -68,7 +68,7 @@ const activities = [
     {
         id: 3,
         title: "Prompt Kraft",
-        time: "Day 1, 21/04/26 | 4:00 PM - 6:00 PM",
+        time: "Day 1, 21/4/26 at 05:00 PM - 07:00 PM",
         description: "A hands-on web development challenge where participants interpret and transform a design prompt into a functional webpage.",
         instructions: [
             "Each team will receive an initial design prompt at the start of the round",
@@ -101,7 +101,7 @@ const activities = [
     {
         id: 4,
         title: "OutputArena",
-        time: "Day 2, 22/4/26 | 09:00 AM - 11:00 AM",
+        time: "Day 2, 22/4/26 at 12:00 PM - 01:00 PM",
         description: "A logic-driven challenge where participants manually trace code snippets and predict the exact final output.",
         instructions: [
             "Participants will be given a set of code snippets (6)",
@@ -131,7 +131,7 @@ const activities = [
     {
         id: 5,
         title: "AlgoBid",
-        time: "Day 2, 22/4/26 | 11:30 AM - 1:00 PM",
+        time: "Day 2, 22/4/26 at 02:00 PM - 03:30 PM",
         description: "A strategic problem-solving challenge with an auction phase to bid on coding problems using starting points.",
         instructions: [
             "Each team starts with a fixed number of bidding points (1000 points)",
@@ -162,7 +162,7 @@ const activities = [
     {
         id: 6,
         title: "The Founder's Stage",
-        time: "Day 2, 22/4/26 | 02:00 PM - 03:30 PM",
+        time: "Day 2, 22/4/26 at 05:00 PM - 06:00 PM",
         description: "The final round where teams prepare and pitch their innovative ideas or products to a panel of judges.",
         instructions: [
             "Total time: 60 minutes (Preparation + Presentation)",
